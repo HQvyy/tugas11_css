@@ -84,39 +84,29 @@ main div {
 
 /*footer*/
 
-.footer {
-  display: flex;
-  flex-direction: row;
-  justify-content: space-between;
-  background-color: white;
-  border-radius: 20px;
+.stats {
   max-width: 80%;
-  margin: 70px auto;
+  margin: 80px auto;
+  padding: 30px 50px;
+  display: flex;
+  justify-content: space-between;
+  border-radius: 20px;
+  background: white;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
 }
 
-.footer1 {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  grid-template-rows: auto auto;
+.stat {
+  display: flex;
   align-items: center;
+  gap: 20px;
 }
 
-.img {
-  grid-row: span 2;
-  margin-right: 20px;
-}
-
-.user {
+.stat img {
   width: 35px;
-  height: 35px;
 }
 
-.txt {
-  font-weight: bold;
+.number {
   font-size: 20px;
-  margin-bottom: 10px;
-}
-
-.users {
-  color: #4f5665;
+  font-weight: bold;
+  color: black;
 }
